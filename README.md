@@ -215,6 +215,7 @@ A curated, skill-level organized guide to essential resources for [Claude Code](
 | [Omnara](https://github.com/omnara-ai/omnara) | Ishaan Sehgal | Command center syncing Claude Code sessions across terminal, web, and mobile with team collaboration |
 | [Claudable](https://github.com/opactorai/Claudable) | Ethan Park | Open-source web builder leveraging local CLI agents like Claude Code and Cursor Agent |
 | [run-claude-docker](https://github.com/jonas/run-claude-docker) | Jonas | Self-contained Docker runner forwarding workspace into isolated container with access to settings and auth |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. |
 
 ### System Internals & Customization
 
